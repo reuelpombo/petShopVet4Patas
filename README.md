@@ -1,0 +1,1 @@
+🐾 Trabalho Final de Programação Orientado a Objetos com TypeScript Sistema de PetShop e Clínica Veterinária com MVC , Foi usado nesse Exercício TypeScript Classes Objetos Construtores Atributos Métodos Encapsulamento Associação entre objetos Composição Import e export Separação em arquivos Organização em pastas MVC simplificado
